@@ -1,4 +1,3 @@
-# Reactivate BSB V4.1.1 and prevent usage of Dupe Bug
 BSB Version 4.1.1 was automatically disabled because of a known Duplication Bug since 3. Of May 2023.  
 To resolve the issue and reactivate the Plugin, you'll need to set two config options.  
 
