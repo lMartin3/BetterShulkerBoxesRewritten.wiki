@@ -8,6 +8,10 @@ To disable the Bug and therefore preventing the use of it, you'll need to set `e
 To reactivate the Plugin, you'll need to set `disable_vulnerable_version_protection` to _**true**_.
 This will disable the automatic check if your current version is vulnerable to any known bugs.
 
+## Restart your Server
+After changing your Configuration, you need to restart your Server.  
+A reload via the /bsb reload command is not sufficient!
+
 ## Discord message about the Vulnerability
 > Hey @everyone, I know that a dupe glitch has been going around in the last few days, but I simply do not have any time at all to allocate to this project. I have added the vulnerable version to the vulnerable version list. Even though this is probably a two line fix I cannot promise to release a patch on a certain date, it might be next week or next month.
 > 
